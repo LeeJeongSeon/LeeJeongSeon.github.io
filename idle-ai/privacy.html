@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Idle AI — 개인정보처리방침 / Privacy Policy</title>
+<title>Idle AI — 개인정보처리방침 / Privacy Policy / プライバシーポリシー</title>
 <style>
   :root { color-scheme: light dark; }
   body {
     max-width: 46rem; margin: 0 auto; padding: 2rem 1.2rem 4rem;
-    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
   }
   h1 { font-size: 1.5rem; margin-bottom: .2rem; }
   h2 { font-size: 1.15rem; margin-top: 2.2rem; padding-top: .6rem; border-top: 1px solid #8884; }
@@ -24,28 +24,33 @@
 </head>
 <body>
 
+<p class="sub" id="ko"><a href="#ko">한국어</a> · <a href="#en" lang="en">English</a> · <a href="#ja" lang="ja">日本語</a></p>
+
 <h1>Idle AI 개인정보처리방침</h1>
-<p class="sub">시행일: 2026년 9월 5일</p>
+<p class="sub">시행일: 2026년 12월 4일</p>
 
 <p>
-  <strong>Idle AI</strong>(이하 "이 앱")는 이용자의 개인정보를 수집하거나 보관하지 않습니다.
+  <strong>Idle AI</strong>(이하 "이 앱")는 이름·연락처처럼 이용자를 직접 식별하는 정보를 수집하지 않습니다.
   이 앱에는 <strong>자체 서버가 없고</strong>, 앱이 직접 외부로 데이터를 전송하는 코드도 없습니다.
-  다만 광고와 앱 안정성·이용 통계를 위해 아래의 <strong>제3자 서비스</strong>가 기기에서 정보를 수집합니다.
+  다만 광고와 앱 안정성·이용 통계를 위해 아래의 <strong>제3자 서비스</strong>가 기기에서 정보를 수집하며,
+  개발자는 그중 이용 통계와 오류 정보를 열람합니다.
   이 방침은 그 내용을 밝히기 위한 것입니다.
 </p>
 
-<h2>1. 개발자가 수집·보관하는 정보 — 없음</h2>
+<h2>1. 개발자가 다루는 정보</h2>
 <p>
   이 앱은 회원가입·로그인이 없고, 개발자가 운영하는 서버가 없습니다.
-  따라서 개발자는 이용자의 어떤 정보도 <strong>수집하거나 보관하지 않습니다.</strong>
+  개발자는 2항의 Firebase Analytics(이용 통계)와 Firebase Crashlytics(오류 정보)가 수집한 내용을 Google이 제공하는 화면에서 열람하며,
+  이용 통계는 분석을 위해 Google Cloud(미국 리전)의 BigQuery로 내보내 <strong>최대 60일</strong> 보관합니다.
+  이 정보에는 이름·연락처 등 이용자를 직접 식별하는 정보가 들어 있지 않습니다.
 </p>
 
-<h3>이 앱이 입력받는 이름은 기기 밖으로 나가지 않습니다</h3>
+<h3>입력한 이름은 개발자나 제3자에게 전송되지 않습니다</h3>
 <p>
   이 앱은 게임 진행을 위해 <strong>이용자가 부르는 호칭</strong>과 <strong>AI에게 지어 준 이름</strong>을 입력받습니다.
-  이 두 값은 <strong>기기 안의 저장 공간에만</strong> 기록되며 게임 대사를 표시하는 데에만 쓰입니다.
-  외부로 전송되지 않고, 아래의 광고·분석 서비스에도 포함되지 않습니다.
-  앱을 삭제하거나 게임 내 <strong>「처음부터 다시」</strong>를 실행하면 함께 지워집니다.
+  이 두 값은 <strong>기기 안의 저장 공간</strong>에 기록되며 게임 대사를 표시하는 데에만 쓰입니다.
+  개발자에게 전송되지 않고, 아래의 광고·분석 서비스에도 포함되지 않습니다(운영체제의 백업은 4항).
+  앱을 삭제하거나 게임 내 <strong>「처음부터 다시」 → 「아예 처음부터」</strong>를 실행하면 함께 지워집니다.
 </p>
 
 <h2>2. 제3자 서비스가 수집하는 정보</h2>
@@ -92,15 +97,14 @@
     기기 설정의 <em>설정 &rsaquo; Google &rsaquo; 광고</em>에서 광고 ID를 삭제하거나 맞춤 광고를 끌 수 있습니다.
   </li>
   <li>
-    <strong>iOS</strong> — 이 앱은 <strong>앱 추적 권한(ATT)을 요청하지 않으며 IDFA를 수집하지 않습니다.</strong>
-    따라서 iOS에서는 맞춤형 광고가 게재되지 않습니다.
+    <strong>iOS</strong> — 이 앱은 <strong>앱 추적 권한(App Tracking Transparency)을 요청하지 않으며 IDFA를 사용하지 않습니다.</strong>
   </li>
 </ul>
 
 <h2>4. 기기에 저장되는 정보</h2>
 <p>
   게임 진행 상황(진도·설정·입력한 이름·구매 이력)은 <strong>기기 내부 저장 공간</strong>에만 기록됩니다.
-  이 정보는 외부로 전송되지 않습니다.
+  이 정보는 개발자나 제3자에게 전송되지 않습니다.
 </p>
 <p>
   다만 이용자가 운영체제의 백업 기능(Android 자동 백업, iOS iCloud 백업 등)을 켜 둔 경우,
@@ -111,8 +115,8 @@
 
 <h2>5. 보관 기간과 삭제</h2>
 <ul>
-  <li>개발자가 보관하는 정보가 없으므로 개발자 측의 보관 기간은 존재하지 않습니다.</li>
-  <li>기기에 저장된 게임 정보는 <strong>앱을 삭제</strong>하거나 게임 내 <strong>「처음부터 다시」</strong>로 지울 수 있습니다.</li>
+  <li>개발자가 보관하는 이용 통계(1항)는 내보낸 날로부터 <strong>60일</strong>이 지나면 자동으로 삭제됩니다.</li>
+  <li>기기에 저장된 게임 정보는 <strong>앱을 삭제</strong>하거나 게임 내 <strong>「처음부터 다시」 → 「아예 처음부터」</strong>로 지울 수 있습니다. 「아예 처음부터」는 구매 내역만 남기고 지웁니다.</li>
   <li>제3자 서비스가 수집한 정보의 보관·삭제는 각 사업자의 정책을 따르며, 위 링크에서 삭제를 요청할 수 있습니다.</li>
 </ul>
 
@@ -137,34 +141,38 @@
 
 <h2>9. 연락처</h2>
 <p>
+  운영자: Narae Labs<br>
   문의: <a href="mailto:contact@naraelab.com">contact@naraelab.com</a>
 </p>
 
 <!-- ────────────────────────────────────────────────────────── -->
 
-<div class="lang" lang="en">
+<div class="lang" lang="en" id="en">
 <h1>Idle AI — Privacy Policy</h1>
-<p class="sub">Effective date: September 5, 2026</p>
+<p class="sub">Effective date: December 4, 2026</p>
 
 <p>
-  <strong>Idle AI</strong> ("the app") does not collect or store any personal information.
+  <strong>Idle AI</strong> ("the app") does not collect information that directly identifies you, such as your name or contact details.
   The app has <strong>no server of its own</strong> and contains no code that sends data to the developer.
   However, the <strong>third-party services</strong> listed below collect information on the device
-  in order to serve ads and to measure stability and usage. This policy explains what they collect.
+  in order to serve ads and to measure stability and usage, and the developer can view the usage statistics and crash reports among them.
+  This policy explains what is collected.
 </p>
 
-<h2>1. Information collected by the developer — none</h2>
+<h2>1. Information the developer handles</h2>
 <p>
   The app has no accounts and no sign-in, and the developer operates no server.
-  The developer therefore <strong>does not collect or retain any user information.</strong>
+  The developer views what Firebase Analytics (usage statistics) and Firebase Crashlytics (crash reports) collect, as listed in section 2, through Google's consoles,
+  and exports the usage statistics to BigQuery on Google Cloud (US region) for analysis, where they are kept for <strong>up to 60 days</strong>.
+  This information does not include your name, contact details or anything else that directly identifies you.
 </p>
 
-<h3>The names you enter never leave your device</h3>
+<h3>The names you enter are not sent to the developer or third parties</h3>
 <p>
   The app asks for a <strong>name it should call you</strong> and a <strong>name you give the AI</strong>.
-  Both are stored <strong>only in the device's local storage</strong> and are used solely to render in-game dialogue.
-  They are not transmitted anywhere and are not included in the advertising or analytics data described below.
-  They are deleted when you uninstall the app or use the in-game <strong>"처음부터 다시" (Start Over)</strong> option.
+  Both are stored <strong>in the device's local storage</strong> and are used solely to render in-game dialogue.
+  They are not sent to the developer and are not included in the advertising or analytics data described below (for operating-system backups, see section 4).
+  They are deleted when you uninstall the app or use the in-game <strong>"Start over" → "From scratch"</strong> option.
 </p>
 
 <h2>2. Information collected by third-party services</h2>
@@ -207,15 +215,14 @@
     <em>Settings &rsaquo; Google &rsaquo; Ads</em>.
   </li>
   <li>
-    <strong>iOS</strong> — the app <strong>does not request App Tracking Transparency permission and does not collect the IDFA.</strong>
-    Personalized ads are therefore not served on iOS.
+    <strong>iOS</strong> — the app <strong>does not request App Tracking Transparency permission and does not use the IDFA.</strong>
   </li>
 </ul>
 
 <h2>4. Information stored on your device</h2>
 <p>
   Game progress (progression, settings, the names you entered, purchase records) is stored
-  <strong>only in the device's local storage</strong> and is not transmitted anywhere.
+  <strong>only in the device's local storage</strong> and is not sent to the developer or third parties.
 </p>
 <p>
   If you have enabled your operating system's backup feature (Android Auto Backup, iOS iCloud Backup),
@@ -226,8 +233,8 @@
 
 <h2>5. Retention and deletion</h2>
 <ul>
-  <li>The developer retains nothing, so no developer-side retention period exists.</li>
-  <li>Data stored on the device can be removed by <strong>uninstalling the app</strong> or using the in-game <strong>"처음부터 다시" (Start Over)</strong> option.</li>
+  <li>Usage statistics kept by the developer (section 1) are deleted automatically <strong>60 days</strong> after export.</li>
+  <li>Data stored on the device can be removed by <strong>uninstalling the app</strong> or using the in-game <strong>"Start over" → "From scratch"</strong> option. "From scratch" erases everything except purchase records.</li>
   <li>Retention and deletion of data collected by third parties follow those providers' policies; you may submit requests through the links in section 2.</li>
 </ul>
 
@@ -253,7 +260,131 @@
 
 <h2>9. Contact</h2>
 <p>
+  Operator: Narae Labs<br>
   <a href="mailto:contact@naraelab.com">contact@naraelab.com</a>
+</p>
+</div>
+
+<!-- ────────────────────────────────────────────────────────── -->
+
+<div class="lang" lang="ja" id="ja">
+<h1>Idle AI プライバシーポリシー</h1>
+<p class="sub">施行日：2026年12月4日</p>
+
+<p>
+  <strong>Idle AI</strong>(以下「本アプリ」)は、氏名・連絡先など利用者を直接特定する情報を収集しません。
+  本アプリには<strong>独自のサーバーがなく</strong>、本アプリが自ら外部へデータを送信するコードもありません。
+  ただし、広告の配信とアプリの安定性・利用状況の把握のために、下記の<strong>第三者サービス</strong>が端末から情報を収集し、
+  開発者はそのうち利用統計とエラー情報を閲覧します。
+  本ポリシーは、その内容を明らかにするためのものです。
+</p>
+
+<h2>1. 開発者が取り扱う情報</h2>
+<p>
+  本アプリには会員登録・ログインがなく、開発者が運営するサーバーもありません。
+  開発者は、上記2の Firebase Analytics(利用統計)と Firebase Crashlytics(エラー情報)が収集した内容を Google が提供する画面で閲覧し、
+  利用統計は分析のため Google Cloud(米国リージョン)の BigQuery に書き出して<strong>最大60日間</strong>保管します。
+  これらの情報に、氏名・連絡先など利用者を直接特定する情報は含まれません。
+</p>
+
+<h3>入力した名前は開発者や第三者に送信されません</h3>
+<p>
+  本アプリはゲーム進行のため、<strong>利用者の呼び名</strong>と<strong>AIに付けた名前</strong>の入力を受け付けます。
+  この二つの値は<strong>端末内のストレージ</strong>に記録され、ゲーム内のセリフの表示にだけ使われます。
+  開発者へ送信されることはなく、下記の広告・分析サービスにも含まれません(OS のバックアップについては上記4)。
+  アプリを削除するか、ゲーム内の<strong>「最初からやり直す」→「完全に最初から」</strong>を実行すると、あわせて消去されます。
+</p>
+
+<h2>2. 第三者サービスが収集する情報</h2>
+<p>本アプリには次のサービスが含まれており、各事業者が自社のポリシーに従って情報を収集・利用します。</p>
+
+<table>
+  <tr><th>サービス</th><th>収集される情報</th><th>目的</th></tr>
+  <tr>
+    <td>Google AdMob<br>(広告)</td>
+    <td>広告識別子(Android 広告 ID)、端末識別子、IP アドレスから推定される<strong>おおよその位置</strong>(国・地域レベル)、広告の表示・クリックの記録</td>
+    <td>広告の配信と成果測定</td>
+  </tr>
+  <tr>
+    <td>Google Firebase Analytics<br>(利用統計)</td>
+    <td>アプリインスタンス識別子、アプリ内の利用記録(画面の表示・進行段階など)、おおよその位置、アプリ内課金の<strong>金額と通貨</strong></td>
+    <td>利用の流れの分析と改善</td>
+  </tr>
+  <tr>
+    <td>Google Firebase Crashlytics<br>(エラー収集)</td>
+    <td>アプリが異常終了したときのエラー情報、端末のモデル・OS バージョン、アプリインスタンス識別子</td>
+    <td>エラー原因の把握と修正</td>
+  </tr>
+  <tr>
+    <td>App Store / Google Play<br>(アプリ内課金)</td>
+    <td>決済処理は<strong>各ストアが行い</strong>、本アプリは決済の成否のみを受け取ります。カード番号などの支払い手段の情報を本アプリが扱うことはありません。</td>
+    <td>アプリ内アイテムの購入</td>
+  </tr>
+</table>
+
+<p>
+  上記の情報は各事業者へ<strong>直接送信</strong>され、開発者を経由しません。
+  各事業者の取り扱いについては、次のページで確認できます。
+</p>
+<ul>
+  <li>Google プライバシーポリシー:<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>Google の広告技術について:<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+  <li>Apple プライバシーポリシー:<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+</ul>
+
+<h2>3. 広告とパーソナライズ広告</h2>
+<ul>
+  <li>
+    <strong>Android</strong> — 端末の広告 ID が使われ、<strong>パーソナライズ(個人に合わせた)広告が表示される場合があります。</strong>
+    端末の<em>設定 &rsaquo; Google &rsaquo; 広告</em>で、広告 ID を削除したり、パーソナライズ広告をオフにしたりできます。
+  </li>
+  <li>
+    <strong>iOS</strong> — 本アプリは<strong>アプリのトラッキング許可(App Tracking Transparency)を求めず、IDFA を使用しません。</strong>
+  </li>
+</ul>
+
+<h2>4. 端末に保存される情報</h2>
+<p>
+  ゲームの進行状況(進み具合・設定・入力した名前・購入履歴)は<strong>端末内のストレージ</strong>にのみ記録されます。
+  これらの情報が開発者や第三者へ送信されることはありません。
+</p>
+<p>
+  ただし、利用者が OS のバックアップ機能(Android の自動バックアップ、iOS の iCloud バックアップなど)をオンにしている場合、
+  <strong>その保存内容が利用者ご本人のクラウドアカウントにバックアップされることがあります。</strong>
+  これは OS が提供する機能であり、開発者がそのバックアップにアクセスすることはできません。
+  端末の設定で、本アプリのバックアップをオフにできます。
+</p>
+
+<h2>5. 保管期間と削除</h2>
+<ul>
+  <li>開発者が保管する利用統計(上記1)は、書き出しから<strong>60日</strong>が過ぎると自動的に削除されます。</li>
+  <li>端末に保存されたゲーム情報は、<strong>アプリの削除</strong>またはゲーム内の<strong>「最初からやり直す」→「完全に最初から」</strong>で消去できます。「完全に最初から」は購入履歴だけを残して消去します。</li>
+  <li>第三者サービスが収集した情報の保管・削除は各事業者のポリシーに従い、上記のリンクから削除を依頼できます。</li>
+</ul>
+
+<h2>6. 子どもの個人情報</h2>
+<p>
+  本アプリは<strong>13歳以上</strong>を対象としています。
+  開発者は、13歳未満の子どもの個人情報を意図的に収集しません。
+  13歳未満の子どもの情報が収集されたと思われる場合は、下記の連絡先までお知らせください。確認のうえ対応します。
+</p>
+
+<h2>7. 利用者の権利</h2>
+<p>
+  利用者は、広告識別子のリセット・パーソナライズ広告の拒否(上記3)、端末に保存された情報の削除(上記5)、
+  そして第三者事業者への開示・削除の請求(上記2のリンク)によって、ご自身の情報を管理できます。
+  そのほかのお問い合わせは、下記の連絡先までお送りください。返信いたします。
+</p>
+
+<h2>8. ポリシーの変更</h2>
+<p>
+  本アプリに含まれるサービスや収集項目が変わった場合は本ポリシーを更新し、このページ上部の施行日もあわせて改めます。
+</p>
+
+<h2>9. 連絡先</h2>
+<p>
+  運営者:Narae Labs<br>
+  お問い合わせ:<a href="mailto:contact@naraelab.com">contact@naraelab.com</a>
 </p>
 </div>
 
